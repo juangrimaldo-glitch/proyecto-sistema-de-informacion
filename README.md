@@ -14,7 +14,7 @@ Numeros y texto.
 Controla, organiza y gestiona los productos del negocio.
 
 *¿Valida?
-Mostrar el stock de los productos.
+Nombre de los productos, que se usen numeros para el precio y la cantidad de stock.
 
 *¿Calcula?
 Calcula la cantidad de producto que queda y las ganancias.
@@ -35,8 +35,14 @@ Si, porque el administrador notaria que productos se venden mas y se abasteceria
 
 ## Usuarios y Roles
 *¿Quien usa el sitema?
+El dueño del local y un trabajador.
+
 *¿Todos hacen lo mismo?
+Si, accederan a la misma informacion.
+
 *¿Hay permisos?
+Si, un login donde pondran digitar los datos para acceder unicamente ellos y nadie mas.
+
 ## Informacion manejada
 *¿Que datos son criticos?
 *¿Que no se puede perder?
